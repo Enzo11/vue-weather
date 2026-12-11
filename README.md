@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Enzo11/vue-weather/main/assets/hero.svg" width="100%" alt="VUE WEATHER animated banner" />
+
+</div>
+
 # Vue Weather
 
 A Vue.js weather application project built with the Vue CLI development workflow.

@@ -1,26 +1,41 @@
-# vue-weather
+# Vue Weather
 
-## Project setup
-```
+A Vue.js weather application project built with the Vue CLI development workflow.
+
+## Getting started
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
-### Compiles and hot-reloads for development
-```
+Run the development server:
+
+```bash
 npm run serve
 ```
 
-### Compiles and minifies for production
-```
+Create a production build:
+
+```bash
 npm run build
 ```
 
-### Lints and fixes files
-```
+Run lint checks:
+
+```bash
 npm run lint
 ```
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
-# vue-weather
-# vue-weather
+## Development
+
+The repository uses the Vue CLI service commands. Check the source code and configuration for any weather-data provider, API key requirements, and environment variables before running or deploying the application.
+
+## Status
+
+A Vue learning project. Dependency versions and the original build setup may need updating for current Node.js releases.
+
+## License
+
+No license is specified in this repository. All rights reserved unless a license is added.
